@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "miyako/curl",
+    "repository_id": "890596183",
+    "owner_id": "1725068",
+    "workflow_ref": "miyako/curl/.github/workflows/windows-signing.yml@refs/heads/main",
+    "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
+    "ref": "refs/heads/main",
+    "event": "workflow_dispatch",
+    "commit": "30229d7ad8e243e1e784350da3db7f34caab0d08",
+    "run_id": "49751577445",
+    "run_attempt": "1",
+    "artifact_id": "16975558947",
+    "artifact_sha256": "d838a148d44d0bc200f87e49cb624d14bf80eab80714fe2537486a44c6cb2886",
+    "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
+    "policy_sha": "04844fd43bea94c68ab62630c9a97e854b140da2"
+  },
+  "files": [
+    {
+      "path": "curl.exe",
+      "original_sha256": "56e28a9cabc1ef5b4e1d44bfdd53f7057d36077f1d88bf1968f47dddbe0569e6",
+      "signed_sha256": "bfffbc5cb25b505e9e117a0f6be8d61834eac582e44068439a6e989df0f2c97d",
+      "signature": {
+        "path": "curl.exe",
+        "valid": true,
+        "subject": "CN=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, O=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, L=\u6e0b\u8c37\u533a, S=Tokyo-to, C=JP",
+        "profile_eku": "1.3.6.1.4.1.311.97.463203905.194164305.189419576.777365369",
+        "signer_thumbprint": "87A4468E9C564453AE0B2AC14E37C4844F54196E",
+        "signer_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270",
+        "timestamped": true,
+        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "timestamp_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270"
+      }
+    }
+  ]
+}
